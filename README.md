@@ -57,8 +57,8 @@ initialization remains in this repository.
 ## Clone and initialize submodules
 
 ```sh
-git clone --recurse-submodules <repository-url> r5fss0-0_am64x_soes
-cd r5fss0-0_am64x_soes
+git clone --recurse-submodules <repository-url> am64x-soes
+cd am64x-soes
 ```
 
 For an existing checkout:
@@ -75,7 +75,7 @@ The submodules are:
 ## Add and build the project in CCS Theia
 
 1. Select **File > Add Folder to Workspace**.
-2. Add `/home/amargan/work/code/firmware/r5fss0-0_am64x_soes`.
+2. Add `/home/amargan/work/code/firmware/am64x-soes`.
 3. Select the `r5fss0-0_am64x_soes` project.
 4. Build the `Debug` or `Release` configuration through CCS.
 
