@@ -191,7 +191,7 @@ else
 ccs_init_elf_file = sdkPath+"/tools/ccs_load/am64x/sciclient_ccs_init.release.out";
 
 // !!! EDIT THIS !!! Add absolute path to the CCXML file here.
-fileCcxml = "/home/amargan/work/code/firmware/am64x-soes/targetConfigs/AM64x.ccxml";
+fileCcxml = "/home/amargan/work/code/firmware/r5fss0-0_am64x_soes/targetConfigs/AM64x.ccxml";
 
 // Create scripting environment and get debug server if running standalone
 if (!withinCCS)
