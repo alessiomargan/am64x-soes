@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "AM64x.ccxml",
+            "type": "ccs-debug",
+            "request": "launch",
+            "targetConfig": "${workspaceFolder}/targetConfigs/AM64x.ccxml"
+        },
+        {
+            "name": "r5fss0-0_nortos_soes",
+            "type": "ccs-debug",
+            "request": "launch",
+            "projectInfo": {
+                "name": "r5fss0-0_nortos_soes",
+                "resourceId": "/r5fss0-0_nortos_soes"
+            },
+            "connections": [
+                {
+                    "name": "Texas Instruments XDS110 USB Debug Probe",
+                    "cores": [
+                        {
+                            "name": "CortexA53_0",
+                            "debuggerSettings": {
+                                "data": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\" ?>\n<PropertyValues/>\n"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

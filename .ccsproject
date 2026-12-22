@@ -12,4 +12,5 @@
 	<activeTargetConfiguration value="targetConfigs/AM64x.ccxml"/>
 	<isTargetConfigurationManual value="false"/>
 	<filesToOpen value="src/main.c"/>
+	<convertedVirtualResources value="example.syscfg::(type=1;location=INDUSTRIAL_COMMUNICATIONS_SDK_PATH/examples/industrial_comms/ethercat_subdevice_beckhoff_ssc_demo/am64x-evm/r5fss0-0_freertos/example.syscfg;)"/>
 </projectOptions>

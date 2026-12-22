@@ -1,4 +1,10 @@
 eclipse.preferences.version=1
+encoding//Debug/external/SOES/soes/hal/advr_esc/subdir_rules.mk=UTF-8
+encoding//Debug/external/SOES/soes/hal/advr_esc/subdir_vars.mk=UTF-8
+encoding//Debug/external/SOES/soes/subdir_rules.mk=UTF-8
+encoding//Debug/external/SOES/soes/subdir_vars.mk=UTF-8
+encoding//Debug/external/uc-test/common_src/soes_test/subdir_rules.mk=UTF-8
+encoding//Debug/external/uc-test/common_src/soes_test/subdir_vars.mk=UTF-8
 encoding//Debug/hal/advr_esc/subdir_rules.mk=UTF-8
 encoding//Debug/hal/advr_esc/subdir_vars.mk=UTF-8
 encoding//Debug/makefile=UTF-8

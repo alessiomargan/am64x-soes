@@ -17,18 +17,6 @@
 		<nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
 		<nature>org.eclipse.cdt.core.ccnature</nature>
 	</natures>
-	<linkedResources>
-		<link>
-			<name>example.syscfg</name>
-			<type>1</type>
-			<locationURI>INDUSTRIAL_COMMUNICATIONS_SDK_PATH/examples/industrial_comms/ethercat_subdevice_beckhoff_ssc_demo/am64x-evm/r5fss0-0_freertos/example.syscfg</locationURI>
-		</link>
-		<link>
-			<name>tiescsoc.c</name>
-			<type>1</type>
-			<locationURI>INDUSTRIAL_COMMUNICATIONS_SDK_PATH/examples/industrial_comms/ethercat_subdevice_beckhoff_ssc_demo/am64x-evm/tiescsoc.c</locationURI>
-		</link>
-	</linkedResources>
 	<variableList>
 		<variable>
 			<name>INDUSTRIAL_COMMUNICATIONS_SDK_PATH</name>
