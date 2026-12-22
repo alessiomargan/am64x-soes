@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>r5fss0-0_nortos_soes</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.cdt.managedbuilder.core.genmakebuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>com.ti.ccstudio.core.ccsNature</nature>
+		<nature>org.eclipse.cdt.core.cnature</nature>
+		<nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
+		<nature>org.eclipse.cdt.core.ccnature</nature>
+	</natures>
+	<linkedResources>
+		<link>
+			<name>example.syscfg</name>
+			<type>1</type>
+			<locationURI>INDUSTRIAL_COMMUNICATIONS_SDK_PATH/examples/industrial_comms/ethercat_subdevice_beckhoff_ssc_demo/am64x-evm/r5fss0-0_freertos/example.syscfg</locationURI>
+		</link>
+		<link>
+			<name>tiescsoc.c</name>
+			<type>1</type>
+			<locationURI>INDUSTRIAL_COMMUNICATIONS_SDK_PATH/examples/industrial_comms/ethercat_subdevice_beckhoff_ssc_demo/am64x-evm/tiescsoc.c</locationURI>
+		</link>
+	</linkedResources>
+	<variableList>
+		<variable>
+			<name>INDUSTRIAL_COMMUNICATIONS_SDK_PATH</name>
+			<value>$%7BCOM_TI_INDUSTRIAL_COMMUNICATIONS_SDK_AM64X_INSTALL_DIR%7D</value>
+		</variable>
+		<variable>
+			<name>MCU_PLUS_SDK_PATH</name>
+			<value>$%7BCOM_TI_MCU_PLUS_SDK_AM64X_INSTALL_DIR%7D</value>
+		</variable>
+	</variableList>
+</projectDescription>

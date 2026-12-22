@@ -1,0 +1,6 @@
+Debug/
+Release/
+*.map
+*.out
+*.mcelf*
+.clangd
